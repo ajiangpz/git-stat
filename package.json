@@ -1,0 +1,10 @@
+{
+  "name": "git-stat",
+  "version": "0.1.0",
+  "description": "Git code line statistics CLI",
+  "bin": {
+    "git-stat": "git-stat.js"
+  },
+  "type": "commonjs",
+  "license": "MIT"
+}
